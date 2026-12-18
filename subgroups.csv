@@ -1,0 +1,4 @@
+health,records,observed,predicted,bias,model_mae,pooled_mae
+average,3509,19337,19541.2696,0.0582,4.1059,4.3607
+excellent,343,1176,1197.5654,0.0629,2.7722,3.9883
+poor,554,4929,4966.5830,0.0678,6.2447,5.9883
